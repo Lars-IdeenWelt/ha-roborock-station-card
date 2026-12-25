@@ -47,3 +47,7 @@ Die Roborock-Integration malt jede Raum-ID in einer festen Farbe, daran erkennt 
 ```bash
 node vorschau/render.js "$(node -p "require.resolve('@mdi/js')")"
 ```
+
+## Lizenz
+
+[MIT](LICENSE)
